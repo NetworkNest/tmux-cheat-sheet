@@ -7,7 +7,7 @@ A vault-ready [tmux](https://github.com/tmux/tmux) cheat sheet organized by work
 ## What's Inside
 
 - `tmux-cheat-sheet.md` — Obsidian note with YAML frontmatter (`tags`, `aliases`, `created`, `source`), callouts, and internal anchor links.
-- `config/tmux.conf` — Optional starter config (mouse support, vi copy mode, and optional prefix/split bindings).
+- `config/tmux.conf` — Optional starter config (mouse support, vi copy mode, optional prefix/split bindings, and based window and pane number indexing).
 
 ## Sessions
 
@@ -68,21 +68,5 @@ Copy `config/tmux.conf` to `~/.tmux.conf`, then reload live with:
 tmux source ~/.tmux.conf
 ```
 
-### Enable mouse support (replaces deprecated mode-mouse options)
-set -g mouse on
-
-
-### Vi-style keys in copy mode (Space to select, Enter to copy)
-setw -g mode-keys vi
-
-
-### Optional: ergonomic prefix (Ctrl+a)
-set -g prefix C-a
-unbind C-b
-bind C-a send-prefix
-
-### Optional: intuitive split bindings
-bind | split-window -h
-bind - split-window -v
 
 
