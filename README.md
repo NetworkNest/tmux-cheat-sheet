@@ -68,18 +68,18 @@ Copy `config/tmux.conf` to `~/.tmux.conf`, then reload live with:
 tmux source ~/.tmux.conf
 ```
 
-# Enable mouse support (replaces deprecated mode-mouse options)
+### Enable mouse support (replaces deprecated mode-mouse options)
 set -g mouse on
 
-# Vi-style keys in copy mode (Space to select, Enter to copy)
+### Vi-style keys in copy mode (Space to select, Enter to copy)
 setw -g mode-keys vi
 
-# Optional: ergonomic prefix (Ctrl+a)
+### Optional: ergonomic prefix (Ctrl+a)
 set -g prefix C-a
 unbind C-b
 bind C-a send-prefix
 
-# Optional: intuitive split bindings
+### Optional: intuitive split bindings
 bind | split-window -h
 bind - split-window -v
 
