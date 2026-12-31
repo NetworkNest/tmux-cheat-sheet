@@ -71,8 +71,10 @@ tmux source ~/.tmux.conf
 ### Enable mouse support (replaces deprecated mode-mouse options)
 set -g mouse on
 
+
 ### Vi-style keys in copy mode (Space to select, Enter to copy)
 setw -g mode-keys vi
+
 
 ### Optional: ergonomic prefix (Ctrl+a)
 set -g prefix C-a
